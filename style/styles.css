@@ -1,0 +1,464 @@
+:root {
+  --bg: #0f1720; 
+  --surface: #0b1220;
+  --muted: #94a3b8;
+  --accent: #06b6d4;
+  --accent-2: #0ea5a4;
+  --glass: rgba(255, 255, 255, 0.04);
+  --main-color: var(--accent);
+  --secondary-color: var(--accent-2);
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* layout helpers */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+ul {
+  list-style: none;
+}
+
+body {
+  direction: rtl;
+  background-color: var(--bg);
+  color: #e6eef6;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* header / nav */
+header {
+  padding-top: 30px;
+  padding-bottom: 30px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 3px 0 rgba(255, 255, 255, 0.02);
+}
+
+.brand,
+header .lo {
+  color: var(--main-color);
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .container nav ul,
+.nav-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+header .container nav ul a,
+.nav-links a {
+  font-size: 18px;
+  text-decoration: none;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 6px 8px;
+  border-radius: 6px;
+  transition: color 0.2s ease, transform 0.15s ease;
+}
+
+header .container nav ul a:hover,
+.nav-links a:hover {
+  color: var(--main-color);
+  transform: translateY(-2px);
+  background: var(--glass);
+}
+
+.section-title {
+  color: #e6eef6;
+  margin-bottom: 12px;
+}
+
+.hero .team .member,
+.students .stud {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.avatar,
+.students .stud .img {
+  flex-basis: 10%;
+}
+.avatar img,
+.students .stud .img img {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 2px solid rgba(255, 255, 255, 0.04);
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.02),
+    rgba(255, 255, 255, 0)
+  );
+}
+.member-info h2 {
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+.member-info p {
+  color: var(--muted);
+  margin: 0;
+}
+
+/* CTA */
+.cta-section {
+  padding-top: 30px;
+  margin-bottom: 10px;
+}
+.cta-section h2 {
+  margin-bottom: 16px;
+  color: var(--muted);
+}
+
+footer {
+  width: 100%;
+  background-color: #071024;
+  padding: 12px 0;
+  color: #9fb3c9;
+  text-align: center;
+}
+
+.contact h2 {
+  width: 300px;
+  padding: 20px;
+  text-align: center;
+  margin: 0 auto 30px auto;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.04);
+  color: var(--main-color);
+}
+
+.footer-lead {
+  margin-bottom: 8px;
+}
+
+.btn-primary,
+.button-5 {
+  border-radius: 0.25rem;
+  box-shadow: rgba(0, 0, 0, 0.02) 0 1px 3px 0;
+  background-color: var(--main-color);
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  padding: 10px;
+  text-decoration: none;
+  transition: all 250ms;
+}
+
+.btn-primary:hover {
+  background-color: var(--secondary-color);
+  box-shadow: 0 8px 24px rgba(6, 182, 212, 0.08);
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+}
+
+/* about us  */
+.hero-title {
+  margin-bottom: 10px;
+  font-size: 28px;
+  color: var(--accent);
+}
+
+.lead {
+  color: var(--muted);
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+
+.spaced-lg {
+  margin-top: 36px;
+}
+
+.spaced-md {
+  margin-top: 28px;
+  margin-bottom: 28px;
+}
+
+.spaced-sm {
+  margin-top: 12px;
+}
+
+.mb-sm {
+  margin-bottom: 8px;
+}
+
+.overview h2,
+.features h2,
+.apps h2 {
+  color: var(--accent);
+}
+
+/* features layout */
+.feature-list {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.feature {
+  background: var(--surface);
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.02);
+  width: calc(33% - 12px);
+}
+
+.feature h3 {
+  margin: 0 0 8px 0;
+}
+
+/* features */
+.feature p {
+  color: var(--muted);
+  margin: 0;
+}
+
+/* Apps grid and responsive helpers */
+.apps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+.app-card {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.02),
+    rgba(255, 255, 255, 0.01)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  padding: 14px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+}
+.app-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.app-card h3 {
+  margin: 0;
+}
+.app-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.app-card .btn-primary {
+  align-self: flex-end;
+}
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-start;
+  align-items: center;
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.social-icons img {
+  width: 28px;
+  height: 28px;
+  display: block;
+}
+
+/* copyright */
+.copyright {
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+.success-msg {
+  color: #9ff3e0;
+  display: none;
+}
+
+table {
+  width: 100%;
+}
+table thead td {
+  color: var(--main-color);
+  font-size: 20px;
+  padding: 10px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.04);
+  text-align: center;
+}
+table thead td:nth-child(1) {
+  width: 100px;
+}
+table tr td {
+  padding: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+  text-align: center;
+  font-size: large;
+  color: #d7e9f2;
+}
+
+table tr td .view-details {
+  display: block;
+  width: 28px;
+  height: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background-color: rgba(255, 255, 255, 0.02);
+  transition: all 0.2s ease;
+  margin: 0 auto;
+  cursor: pointer;
+  color: var(--muted);
+}
+
+table tr td .view-details:hover {
+  background-color: var(--main-color);
+  box-shadow: 0 6px 18px rgba(6, 182, 212, 0.08);
+}
+
+table tr td .view-details.active {
+  background-color: var(--main-color);
+  box-shadow: 0 6px 18px rgba(6, 182, 212, 0.08);
+}
+
+table .app-more.invisible {
+  display: none;
+}
+
+table .app-more td .properties {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: large;
+  text-align: right;
+}
+table .app-more td .properties p {
+  flex-basis: 24%;
+  margin-bottom: 10px;
+}
+table .app-more td .properties p span {
+  font-weight: bold;
+}
+table .app-more td .images {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+table .app-more td .images div {
+  flex-basis: 30%;
+}
+table .app-more td .images div img {
+  max-width: 100%;
+}
+
+/* Add App form styles */
+.add-app h1 {
+  margin: 18px 0;
+  color: var(--accent);
+}
+.app-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: var(--surface);
+  padding: 18px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  margin-bottom: 30px;
+}
+.app-form label {
+  font-weight: 600;
+  color: #e6eef6;
+}
+.app-form input[type="text"],
+.app-form input[type="url"],
+.app-form textarea,
+.app-form select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: transparent;
+  color: #e6eef6;
+}
+.app-form textarea {
+  resize: vertical;
+}
+.form-row {
+  display: flex;
+  gap: 12px;
+}
+.error-msg {
+  color: #ffb3b3;
+  font-size: 13px;
+  margin-top: 6px;
+  display: none;
+}
+.fail {
+  outline: none;
+  border-color: rgba(255, 59, 48, 0.9);
+  box-shadow: 0 6px 18px rgba(255, 59, 48, 0.12);
+  background: rgba(255, 59, 48, 0.02);
+  transition: box-shadow 180ms ease, border-color 180ms ease,
+    background 180ms ease;
+}
+
+/* When an input/select/textarea has the .fail class, show the immediately following .error-msg */
+.app-form input.fail + .error-msg,
+.app-form select.fail + .error-msg,
+.app-form textarea.fail + .error-msg {
+  display: block;
+}
+
+/* Fallback: if JS puts .fail on the element but error-msg is not the immediate sibling, show any following .error-msg */
+.app-form input.fail ~ .error-msg,
+.app-form select.fail ~ .error-msg,
+.app-form textarea.fail ~ .error-msg {
+  display: block;
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.btn-submit,
+.btn-reset {
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-submit {
+  background: var(--accent);
+  color: #04212a;
+  font-weight: 700;
+}
+
+.btn-reset {
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}

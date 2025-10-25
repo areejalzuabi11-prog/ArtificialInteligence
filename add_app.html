@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style/styles.css" />
+    <title>Artificial Intelligence </title>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="brand">
+                <h2> الذكاء الاصطناعي</h2>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="aboutus.html"> عن الموقع</a></li>
+                    <li><a href="apps.html"> قائمة الادوات </a></li>
+                    <li><a href="#"> اضافة اداة </a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="add-app container">
+        <h1>اضافة اداة جديدة</h1>
+        <form action="#" method="post" class="app-form" id="addAppForm">
+            <label for="app-name">اسم التطبيق (بالانكليزي):</label>
+            <input type="text" id="app-name" name="appName" />
+            <div class="error-msg" id="err-appName">هذا الحقل مطلوب — يجب أن يكون كلمة إنجليزية واحدة بدون فراغات.</div>
+
+            <label for="company-name">اسم الشركة (انكليزي):</label>
+            <input type="text" id="company-name" name="companyName" />
+            <div class="error-msg" id="err-companyName">الاسم مطلوب ويجب أن يحتوي حروف إنجليزية فقط ويمكن أن يحتوي
+                فراغات.</div>
+
+            <label for="usage-field">مجال الاستخدام (مثال: كتابة محتوى / صور / تعليم):</label>
+            <input type="text" id="usage-field" name="usageField" />
+            <div class="error-msg" id="err-usageField">هذا الحقل مطلوب.</div>
+
+            <label for="is-free">مجاني / غير مجاني:</label>
+            <select id="is-free" name="isFree">
+                <option value="free">مجاني</option>
+                <option value="paid">غير مجاني</option>
+            </select>
+            <div class="error-msg" id="err-isFree">اختر حالة السعر.</div>
+
+            <label for="app-link">رابط الموقع الإلكتروني للتطبيق:</label>
+            <input type="url" id="app-link" name="appLink" />
+            <div class="error-msg" id="err-appLink">يجب إدخال رابط صالح (http/https).</div>
+
+            <label for="app-image">رابط صورة التطبيق (URL):</label>
+            <input type="url" id="app-image" name="appImage" />
+            <div class="error-msg" id="err-appImage">يجب إدخال رابط صورة صالح.</div>
+
+            <label for="app-description">نبذة عن التطبيق:</label>
+            <textarea id="app-description" name="appDescription" rows="4"></textarea>
+            <div class="error-msg" id="err-appDescription">الرجاء إدخال وصف للتطبيق.</div>
+
+            <div class="form-actions">
+                <button type="button" id="addAppSubmit" class="btn-submit">اضافة الاداة</button>
+                <button type="reset" class="btn-reset">اعادة تعيين</button>
+            </div>
+            <div class="error-msg" id="err-form-global">يوجد أخطاء في الحقول. صححها ثم أعد المحاولة.</div>
+            <div class="success-msg" id="success-msg">تمت إضافة التطبيق بنجاح. سيتم الانتقال إلى صفحة التطبيقات...</div>
+        </form>
+    </main>
+    <footer>
+        <div class="">
+            <p class="footer-lead">تابعنا لمزيد من التحديثات والدروس العملية حول استخدام تطبيقات الذكاء الاصطناعي.
+            </p>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/" target="_blank"><img src="Assets/insta-icon.png"
+                        alt="instagram" /></a>
+                <a href="#" target="_blank"><img src="Assets/twitter-icon.png" alt="twitter" /></a>
+                <a href="https://www.facebook.com/" target="_blank"><img src="Assets/face-icon.png"
+                        alt="facebook" /></a>
+            </div>
+            <p class="copyright">&copy; 2025 الذكاء الاصطناعي</p>
+        </div>
+    </footer>
+    <!-- jquery link -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="myfunctions.js"></script>
+</body>
+
+</html>
